@@ -4,4 +4,6 @@
 |SL.NO | NAME| ROL.NO| COURSE| USN|
 |-------|----------------|--------|---------|-----------|
 |1|POOJA GADAD|1768|EC|01fe22bec265|
-|2|
+|2|SAKSHI CHOLLI|1713|EE|01fe22bee064|
+|3|SRUSHTI SADRE|1716|EE|01fe22bee067|
+|4|ABHISHEK GANIGER|1769|EE|01fe22bee088|
