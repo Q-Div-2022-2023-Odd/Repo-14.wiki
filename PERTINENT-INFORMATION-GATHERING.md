@@ -1,0 +1,5 @@
+# PERTINENT INFORMATION GATHERING
+|SL NO.|LIST OF ELECTRICAL COMPONENTS|LIST OF MECHANICAL COMPONENTS|MECHANISM|FUNCTIONALITIES|LINK|NAME|
+|------|-----------------------------|------------------------|--------|-----------|-----|-------|
+|1|Arduini uno, HC-04 Ultrasonic Sensor|Servo motor,9V Battery|Water Dispensing|Spraying water to microgreens on regular intervals|https://www.youtube.com/watch?v=HPFJp2Eq-Rg|POOJA GADAD|
+|2|12Volt high torque DC Motor,3-12volt power regulator|MDF Plate,Driller,Table router to champer the edges,Screws|Circular rotation|To move the pots in circular path|https://www.youtube.com/watch?v=XoBsN4Bsp10|POOJA GADAD|
