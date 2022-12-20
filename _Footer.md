@@ -1,5 +1,5 @@
  # AUTOMATED HYDROPONIC SYSTEM 
-## So for the project I have seen  these videos and collected this information 
+## So for the project WE have seen  these videos and collected this information 
 https://youtu.be/nyqykZK2Ev4
 
 https://youtu.be/x4eKmNxF6l8
