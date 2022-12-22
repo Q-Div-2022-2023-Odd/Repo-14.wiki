@@ -1,0 +1,11 @@
+* CONCEPT SELECTION 
+** PUGH CHART
+|------------|
+|DESINH OBJECTIVES|WEIGHTS|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4|
+|SAFETY|10|Datum|++|++|+|
+|EASE OF USE|8|Datum|+|+|++|
+|PORTABILITY|9|Datum|0|0|0|
+|USE OF STANDARD PARTS|7|Datum|+|-|+|
+|COST|9|Datum|-|-|--|
+|score(+)|----|0|35|28|40|
+|score(-)|----|0|9|16|18|
