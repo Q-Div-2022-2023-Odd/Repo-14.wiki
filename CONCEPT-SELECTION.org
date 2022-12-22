@@ -33,8 +33,8 @@
 |4|SAFETY |it is safer than ds1 |
 |-|EASE OF USE| easier to use as it is automatic|
 |- |PORTABILITY| it is portable |
-|-|USE OF STANDARD PARTS|
-|-|COST|
+|-|USE OF STANDARD PARTS| it uses all standard parts
+|-|COST| can be little over budget|
 
 
 
