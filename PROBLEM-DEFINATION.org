@@ -31,3 +31,12 @@
 |4|Materials to be used|  The materials used should be growing medium, lots of seeds, water source and some light source|
 |5|Cost| The system should be built and the budget to be minimum.|
 
+** 1.3 IDENTIFYING CLIENT'S OBJECTIVES:
+|SL NO.| OBJECTIVES|
+|------|-----------|
+|1|The system should be user-friendly.|
+|2|The system should be hygienic.|
+|3|The system should be semi-automatic.|
+|4|The system should be portable.|
+|5|The system should be environmental-friendly and easy to use.|
+
