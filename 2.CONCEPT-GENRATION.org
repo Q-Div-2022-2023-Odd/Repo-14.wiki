@@ -13,9 +13,7 @@
    |------------|
 
 2.2 FUNCTION TREE
-![function tree](https://user-images.githubusercontent.com/119642213/209188656-27223489-f551-4bf4-8622-a3ee866810eb.png)
-
-
+![image](https://user-images.githubusercontent.com/119643070/209189748-155ae783-ac69-48fa-b7b2-4238ca817042.png)
 
 
 
