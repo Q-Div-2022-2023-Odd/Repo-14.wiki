@@ -1,0 +1,20 @@
+# 2. CONCEPT GENERTAION AND ARCHITECTURE
+
+2.1  ESTABLISHING FUNCTIONS
+|-------|------|---------|
+|SL NO.|FUNCTIONS|
+|1| How fast  the system should produce the yield?|
+|2| do you need any indicators to alert user to refill the tank? |
+|3| any type of motion in the system is required?|
+|4|do the system need any sensor to indicate ,if the plants get dehydrated?|
+|5| System should be portable|
+|6|Automatic water dispensing mechanism|
+
+   |------------|
+
+2.2 FUNCTION TREE
+![WhatsApp Image 2022-12-22 at 9 55 35 PM](https://user-images.githubusercontent.com/119642213/209179941-7cfe4166-5ff3-4f66-a2c2-8a5289f9f03c.jpeg)
+
+
+
+
