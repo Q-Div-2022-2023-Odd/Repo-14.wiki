@@ -1,4 +1,9 @@
-* 1.PROBLEM DEFINATION
+* 1.PROBLEM DEFINITION:
  
 ** NEED STATEMENT:
-AUTOMATED MICROGREENS SYSTEM which a 
+** Automated microgreen system are attracting more consumers' attention due to their high nutritional value and unique sensory characterisitics. This review focuses mainly on the nutrition quality, sensory evaluation and health benefits of microgreens. Microgreens are rich in vitamins, minerals and phytochemicals including carotenoids. They help in growing edible plants rich in nutrients.
+
+** * 1.1 QUESTIONS AND ANSWERS:
+|SL NO.| QUESTIONS | ANSWERS | OBJECTIVE\FUNCTION\CONSTRAINT |
+|------|-----------|---------|-------------------------------|
+|1|
