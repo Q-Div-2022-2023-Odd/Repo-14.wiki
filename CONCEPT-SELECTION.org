@@ -10,3 +10,33 @@
 |score(+)|----|0|35|28|40|
 |score(-)|----|0|9|16|18|
 |total|43|0|24|12|22|
+|-----------------------------|
+** JUSTIFICATION FOR GIVEN SCORES
+
+|DESIGN NO.|OBJECTIVE|SCORE ALLOCATED|JUSTIFICATION FOR THE ALLOTED SCORE|
+|1| SAFETY |it is not safe 
+|-|EASE OF USE| maintainence is complex|
+|-|PORTABILITY| can be portable but re installation is a difficult task|
+|-|USE OF STANDARD PARTS|
+|-|COST| yes it is on budget|
+|2|SAFETY | it is safer than ds1 as it is horizontally assembled
+                 
+|-|EASE OF USE| it is easy to use as it is automatic
+|- |PORTABILITY| it is not portable 
+|-|USE OF STANDARD PARTS| it uses all standard parts
+|-|COST| it is more or less equals to ds1
+|3|SAFETY |as it is a rack system no disturbance in the system|
+|-|EASE OF USE| as it is fixed system its easy to use|
+|- |PORTABILITY| its a fixed system so no portability|
+|-|USE OF STANDARD PARTS| less usage pf standard usage|
+|-|COST| it is cost effective|
+|4|SAFETY |it is safer than ds1 |
+|-|EASE OF USE| easier to use as it is automatic|
+|- |PORTABILITY| it is portable |
+|-|USE OF STANDARD PARTS|
+|-|COST|
+
+
+
+
+
