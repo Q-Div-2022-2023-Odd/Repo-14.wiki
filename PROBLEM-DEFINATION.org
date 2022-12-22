@@ -14,10 +14,11 @@
 |6|What are the types of containers to be used?|Plastic made up of food graded material| Constraint|
 |7|How fast the system should produce the yield(time duration)?|One week |Function|
 |8|Should it be utilised for both domestic and  commercial purpose?| purely domestic |Constraint|
-|9|What should be the average capacity of water tank?|2 litres|Constraint|
+|9|What should be the average capacity of water tank?|2 litres |Constraint|
 |10|Where the system should be installed, indoor or outdoor?|Indoor |Constraint|
 |11|Any decoratives needed?|colourful LED lights| Constraint|
 |12|What type of water dispensing system is needed?|Automatic |Constraint|
 |13|Any indicators needed to alert the user to refill the tank?|Yes |Function|
-|14|
+|14|Any type of motion in system is required?|Not necessarily but if it is then well and good |Function|
+|15|Do the system need any sensor to indicate if the plants get dehydrated?|Yes | Objective|
 
