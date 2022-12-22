@@ -40,3 +40,36 @@
 |4|The system should be portable.|
 |5|The system should be environmental-friendly and easy to use.|
 
+** PROBLEM DEFINTION 1.1:
+*** Design a semi automatic microgreen system which is able to provide good and hygienic yield. The system must be portable and easy to use.
+
+* 1.4 IDENTIFYING CONSTRAINTS:
+ |SL NO.|CONSTRAINTS|
+ |------|-----------|
+ |1| The dimensions of the system to be 2'2'2 feet|
+ |2| The system should work for 24 hours continuously|
+ |3| The cost of system should not exceed INR 4000|
+ |4| The average capacity of water should not be more than 2 litres.|
+ |5| Plastic containers of food graded material are more preferred.
+ |6| Automatic water dispensing system is required|
+ |7| The system to be used for purely domestic purpose|
+ |8| The system must produce the yield within one or two weeks|
+
+** * PROBLEM DEFINTION VERSION 1.2:
+*** Design a semi automatic microgreen system that is able to provide good and hygienic yield. It should grow plants with more nutritional content. The microgreen should be easily portable and user-friendly. The cost of the system should not exceed INR 4000. It should function continuosly for 24 hours.
+
+* Identifying functions:
+|SL NO.| FUNCTIONS|
+|------|----------|
+|1| The system should provide nutritious yield.|
+|2| Indicators needed to alert for refilling of tank to avoid dehydration of plants.|
+|3| Some kind of motion is required in the system(circular,etc.)|
+|4| Sensors required for the system to sense the plant bowls and keep them moist by sprinkling water|
+
+
+** PROBLEM DEFINTION VERSION 1.3:
+*** Design a semi automatic microgreen system , that is able to provide good and hygienic yield. The system should be portable and easy to use. It should also be eco-friendly and easy to handle. The size of the microgreen should not exceed the space of more than 2'2'2 feet. The microgreen system should function continuously for 24 hours. The total cost of the system should not exceed INR 4000. It should grow plants which are rich in nutrients. The system should alert the user to refill the tank. To avoid the dehydration of plants, each plant bowl in the system is kept moist by the sprinkler which ensures the growth of plants. The microgreen must also alert the users after the complete yield is produced.
+  
+ 
+   
+
