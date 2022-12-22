@@ -13,7 +13,9 @@
    |------------|
 
 2.2 FUNCTION TREE
-![WhatsApp Image 2022-12-22 at 9 55 35 PM](https://user-images.githubusercontent.com/119642213/209179941-7cfe4166-5ff3-4f66-a2c2-8a5289f9f03c.jpeg)
+![function tree](https://user-images.githubusercontent.com/119642213/209184410-925b9819-1ebd-4dff-9942-c5ee56f403a4.png)
+
+
 
 
 
