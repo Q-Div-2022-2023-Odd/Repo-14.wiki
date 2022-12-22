@@ -22,3 +22,12 @@
 |14|Any type of motion in system is required?|Not necessarily but if it is then well and good |Function|
 |15|Do the system need any sensor to indicate if the plants get dehydrated?|Yes | Objective|
 
+** 1.2 BASIC SURVEY AND REQUIREMENTS:
+| SL NO.| OBSERVATION FROM SURVEYS| REQUIREMENTS|
+|-------|-------------------------|-------------|
+|1|Weight of the microgreen| The system should be lightweight|
+|2|It's operations| The system should grow plants rich in nurtritional value and must last for a certain period of time|
+|3|Number of microgreens in a system | 6 or more|
+|4|Materials to be used|  The materials used should be growing medium, lots of seeds, water source and some light source|
+|5|Cost| The system should be built and the budget to be minimum.|
+
