@@ -13,28 +13,27 @@
 |-----------------------------|
 ** JUSTIFICATION FOR GIVEN SCORES
 
-|DESIGN NO.|OBJECTIVE|SCORE ALLOCATED|JUSTIFICATION FOR THE ALLOTED SCORE|
-|1| SAFETY |it is not safe 
-|-|EASE OF USE| maintainence is complex|
-|-|PORTABILITY| can be portable but re installation is a difficult task|
-|-|USE OF STANDARD PARTS|
-|-|COST| yes it is on budget|
-|2|SAFETY | it is safer than ds1 as it is horizontally assembled
-                 
-|-|EASE OF USE| it is easy to use as it is automatic
-|- |PORTABILITY| it is not portable 
-|-|USE OF STANDARD PARTS| it uses all standard parts
-|-|COST| it is more or less equals to ds1
-|3|SAFETY |as it is a rack system no disturbance in the system|
-|-|EASE OF USE| as it is fixed system its easy to use|
-|- |PORTABILITY| its a fixed system so no portability|
-|-|USE OF STANDARD PARTS| less usage pf standard usage|
-|-|COST| it is cost effective|
-|4|SAFETY |it is safer than ds1 |
-|-|EASE OF USE| easier to use as it is automatic|
-|- |PORTABILITY| it is portable |
-|-|USE OF STANDARD PARTS| it uses all standard parts
-|-|COST| can be little over budget|
+|DESIGN NO.|OBJECTIVE|JUSTIFICATION FOR THE ALLOTED SCORE| score alloted |
+|1| SAFETY |it is not safe |0|
+|-|EASE OF USE| maintainence is complex|0|
+|-|PORTABILITY| can be portable but re installation is a difficult task|0|
+|-|USE OF STANDARD PARTS|0|
+|-|COST| yes it is on budget|0|
+|2|SAFETY | it is safer than ds1 as it is horizontally assembled|+20
+|-|EASE OF USE| it is easy to use as it is automatic|+8
+|- |PORTABILITY| it is not portable |-9
+|-|USE OF STANDARD PARTS| it uses all standard parts|+7
+|-|COST| it is more or less equals to ds1|-9
+|3|SAFETY |as it is a rack system no disturbance in the system| +20|
+|-|EASE OF USE| as it is fixed system its easy to use|+8|
+|- |PORTABILITY| its a fixed system so no portability|-9|
+|-|USE OF STANDARD PARTS| less usage pf standard usage|-7|
+|-|COST| it is cost effective|-9|
+|4|SAFETY |it is safer than ds1 |+10|
+|-|EASE OF USE| easier to use as it is automatic|+18|
+|- |PORTABILITY| it is portable |+7|
+|-|USE OF STANDARD PARTS| it uses all standard parts|+7|
+|-|COST| can be little over budget|-18|
 
 
 
