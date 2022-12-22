@@ -6,4 +6,18 @@
 ** * 1.1 QUESTIONS AND ANSWERS:
 |SL NO.| QUESTIONS | ANSWERS | OBJECTIVE\FUNCTION\CONSTRAINT |
 |------|-----------|---------|-------------------------------|
-|1|
+|1|What should be the Budget of the system?| INR 4000 | Constraint |
+|2|What should be the Size of the system?| 2'2'2 feet| Constraint |
+|3|Should the system be environment friendly| Yes | Objective |
+|4|Should the machine be automatic or manual?|Semi automatic| Objective|
+|5|Should the machine be fixed or portable?|Portable| Objective|
+|6|What are the types of containers to be used?|Plastic made up of food graded material| Constraint|
+|7|How fast the system should produce the yield(time duration)?|One week |Function|
+|8|Should it be utilised for both domestic and  commercial purpose?| purely domestic |Constraint|
+|9|What should be the average capacity of water tank?|2 litres|Constraint|
+|10|Where the system should be installed, indoor or outdoor?|Indoor |Constraint|
+|11|Any decoratives needed?|colourful LED lights| Constraint|
+|12|What type of water dispensing system is needed?|Automatic |Constraint|
+|13|Any indicators needed to alert the user to refill the tank?|Yes |Function|
+|14|
+
