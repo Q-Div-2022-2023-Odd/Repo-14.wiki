@@ -7,7 +7,7 @@
 |SL NO.| QUESTIONS | ANSWERS | OBJECTIVE|FUNCTION|CONSTRAINT |
 |------|-----------|---------|-------------------------------|
 |1|What type of system do u require?|Micogreens|yes|||
-|2|What should be the Size of the system?| 2'2'2 feet||| Constraint |
+|2|What should be the Size of the system?| 2'2'2 feet|||yes |
 |3|Should the system be environment friendly| Yes | Objective |||
 |4|Should the machine be automatic or manual?|Semi automatic| Objective|||
 |5|Should the machine be fixed or portable?|Portable| Objective|||
