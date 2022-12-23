@@ -1,5 +1,5 @@
 * CONCEPT SELECTION 
-** PUGH CHART
+**** 3.1 PUGH CHART
 |------------|
 |DESIGN OBJECTIVES|WEIGHTS|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4|
 |SAFETY|10|Datum|++|++|+|
@@ -11,7 +11,7 @@
 |score(-)|----|0|9|16|18|
 |total|43|0|24|12|22|
 |-----------------------------|
-** JUSTIFICATION FOR GIVEN SCORES
+**** 3.2 JUSTIFICATION FOR GIVEN SCORES
 
 |DESIGN NO.|OBJECTIVE|JUSTIFICATION FOR THE ALLOTED SCORE| score alloted |
 |1| SAFETY |it is not safe |0|
