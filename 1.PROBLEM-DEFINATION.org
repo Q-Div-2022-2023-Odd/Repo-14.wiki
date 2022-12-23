@@ -1,7 +1,7 @@
 * 1.PROBLEM DEFINITION:
  
 ** NEED STATEMENT:
-** Automated microgreen system are attracting more consumers' attention due to their high nutritional value and unique sensory characterisitics. This review focuses mainly on the nutrition quality, sensory evaluation and health benefits of microgreens. Microgreens are rich in vitamins, minerals and phytochemicals including carotenoids. They help in growing edible plants rich in nutrients.
+** ARK Agritech startup is developing low cost automated systems to grow micro greens domestically, especially for  urban city compact micro greens domestically, especially for urban city compact homes. Increasing nutri awareness has generated this global need.
 
 ** * 1.1 QUESTIONS AND ANSWERS:
 |SL NO.| QUESTIONS | ANSWERS | OBJECTIVE\FUNCTION\CONSTRAINT |
@@ -12,7 +12,7 @@
 |4|Should the machine be automatic or manual?|Semi automatic| Objective|
 |5|Should the machine be fixed or portable?|Portable| Objective|
 |6|What are the types of containers to be used?|Plastic made up of food graded material| Constraint|
-|7|How fast the system should produce the yield(time duration)?|One week |Function|
+|7|How fast the system should produce the yield(time duration)?|One week |constraint||
 |8|Should it be utilised for both domestic and  commercial purpose?| purely domestic |Constraint|
 |9|What should be the average capacity of water tank?|2 litres |Constraint|
 |10|Where the system should be installed, indoor or outdoor?|Indoor |Constraint|
