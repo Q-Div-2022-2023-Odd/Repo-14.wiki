@@ -4,3 +4,4 @@
 |1|Arduini uno, HC-04 Ultrasonic Sensor|Servo motor,9V Battery|Water Dispensing|Spraying water to microgreens on regular intervals|https://www.youtube.com/watch?v=HPFJp2Eq-Rg|POOJA GADAD|
 |2|12Volt high torque DC Motor,3-12volt power regulator|MDF Plate,Driller,Table router to champer the edges,Screws|Circular rotation|To move the pots in circular path|https://www.youtube.com/watch?v=XoBsN4Bsp10|POOJA GADAD|
 |3|Arduino uno,ultrasonic sensor, Breadboard , relay of 5v|motor, driller,screw, nuts|Dispenstion of water|Dispensing water to microgreens|https://youtu.be/EOnhLrAKLFo|SRUSHTI SADRE|
+|4|5 servo motor,Potentiometer,Adapter, jumper wires|RPM meter,motors, drilling machine,nuts,screws|Circular turntable|Motion of microgreens in circular pattern| https://youtu.be/YFUtLLpzUaU|SRUSHTI SADRE|
