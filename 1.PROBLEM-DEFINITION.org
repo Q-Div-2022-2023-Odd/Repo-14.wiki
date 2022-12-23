@@ -6,14 +6,14 @@
 ** * 1.1 QUESTIONS AND ANSWERS:
 |SL NO.| QUESTIONS | ANSWERS | OBJECTIVE|FUNCTION|CONSTRAINT |
 |------|-----------|---------|-------------------------------|
-|1|What type of system do u require?|Micogreens|yes|||
-|2|What should be the Size of the system?| 2'2'2 feet|||yes |
+|1|What type of system do u require?|Micogreens|Objective|||
+|2|What should be the Size of the system?| 2'2'2 feet|||constaint|
 |3|Should the system be environment friendly| Yes | Objective |||
 |4|Should the machine be automatic or manual?|Semi automatic| Objective|||
 |5|Should the machine be fixed or portable?|Portable| Objective|||
 |6|What are the types of containers to be used?|Plastic made up of food graded material||| Constraint|
 |7|How fast the system should produce the yield(time duration)?|One week |||constraint|
-|8|Should it be utilised for both domestic and  commercial purpose?| purely domestic||||Constraint|
+|8|Should it be utilised for both domestic and  commercial purpose?| purely domestic|||Constraint|
 |9|What should be the average capacity of water tank?|2 litres|||Constraint|
 |10|Where the system should be installed, indoor or outdoor?|Indoor|||Constraint|
 |11|Any decoratives needed?|colourful LED lights||| Constraint|
