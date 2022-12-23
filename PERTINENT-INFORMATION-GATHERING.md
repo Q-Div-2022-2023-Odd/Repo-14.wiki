@@ -6,3 +6,5 @@
 |3|Arduino uno,ultrasonic sensor, Breadboard , relay of 5v|motor, driller,screw, nuts|Dispenstion of water|Dispensing water to microgreens|https://youtu.be/EOnhLrAKLFo|SRUSHTI SADRE|
 |4|5 servo motor,Potentiometer,Adapter, jumper wires|RPM meter,motors, drilling machine,nuts,screws|Circular turntable|Motion of microgreens in circular pattern| https://youtu.be/YFUtLLpzUaU|SRUSHTI SADRE|
 |5|9v battery,12v dc gear motor,on/off switch|pvc electrical pipe, motors,nuts,screws|Giant Movement|giant circular rotation of microgreens|https://youtu.be/kiC3Rca1jRM|ABHISHEK GANIGER|
+|6|water level sensor, 10K potentiometer ,LCD display, breadboard|gear system| supply of water| display of water level| https://youtu.be/n7WRi5U5lQk| Sakshi cholli|
+
