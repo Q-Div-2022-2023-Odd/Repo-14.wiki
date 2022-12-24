@@ -59,6 +59,9 @@
 |Data |	yes|no|
 |spatial|-|-|
 
+![img1](https://user-images.githubusercontent.com/119643070/209443459-41d08297-a392-460f-9515-4a16b8e09b04.jpg)
+
+
 
 * 3.5 Functional Clustering
  
