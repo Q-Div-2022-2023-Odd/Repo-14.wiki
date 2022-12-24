@@ -34,8 +34,12 @@
 |- |PORTABILITY| it is portable |+7|
 |-|USE OF STANDARD PARTS| it uses all standard parts|+7|
 |-|COST| can be little over budget|-18|
+** 3.3 Selected Concept
+![WhatsApp Image 2022-12-24 at 16 13 26](https://user-images.githubusercontent.com/119643070/209439310-19f26551-ce9c-4b39-8366-9a0c2a7099f2.jpg)
 
-** Product Architecture
+
+
+** 3.4Product Architecture
 
 |Dispensing unit| moving unit|indication unit|
 |material interaction|yes|no|
