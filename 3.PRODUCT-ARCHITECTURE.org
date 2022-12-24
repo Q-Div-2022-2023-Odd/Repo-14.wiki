@@ -35,11 +35,15 @@
 |-|USE OF STANDARD PARTS| it uses all standard parts|+7|
 |-|COST| can be little over budget|-18|
 ** 3.3 Selected Concept
-![WhatsApp Image 2022-12-24 at 16 13 24](https://user-images.githubusercontent.com/119643070/209439376-2fea6b72-ab80-4765-a0e8-555680c2b782.jpg)
 
 
 
 
+
+
+
+
+![WhatsApp Image 2022-12-24 at 16 13 24](https://user-images.githubusercontent.com/119643070/209439563-700dc839-7647-43df-ba8d-ea0d461348e2.jpg)
 
 ** 3.4Product Architecture
 
