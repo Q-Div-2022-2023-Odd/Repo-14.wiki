@@ -35,16 +35,8 @@
 |-|USE OF STANDARD PARTS| it uses all standard parts|+7|
 |-|COST| can be little over budget|-18|
 ** 3.3 Selected Concept
-![concept desgn pooja](https://user-images.githubusercontent.com/119643070/209441092-dbc238a0-a200-4525-87b7-aa5b990078f8.jpg)
+![WhatsApp Image 2022-12-24 at 16 13 24](https://user-images.githubusercontent.com/119643070/209441592-e01451f5-d46e-41fd-b5b3-ff196c9bd0be.jpg)
 
-
-
-
-
-
-
-
-![WhatsApp Image 2022-12-24 at 19 47 43](https://user-images.githubusercontent.com/119643070/209440062-629a77dc-2bc1-4027-8945-51ac88bbf6b4.jpg)
 
 ** 3.4 Product Architecture
 
