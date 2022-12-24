@@ -35,7 +35,7 @@
 |-|USE OF STANDARD PARTS| it uses all standard parts|+7|
 |-|COST| can be little over budget|-18|
 
-
+** Product Architecture
 
 |Dispensing unit| moving unit|indication unit|
 |material interaction|yes|no|
