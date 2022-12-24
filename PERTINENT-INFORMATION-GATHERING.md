@@ -7,4 +7,4 @@
 |4|5 servo motor,Potentiometer,Adapter, jumper wires|RPM meter,motors, drilling machine,nuts,screws|Circular turntable|Motion of microgreens in circular pattern| https://youtu.be/YFUtLLpzUaU|SRUSHTI SADRE|
 |5|9v battery,12v dc gear motor,on/off switch|pvc electrical pipe, motors,nuts,screws|Giant Movement|giant circular rotation of microgreens|https://youtu.be/kiC3Rca1jRM|ABHISHEK GANIGER|
 |6|water level sensor, LCD display, breadboard|gear system| supply of water| display of water level| https://youtu.be/n7WRi5U5lQk| Sakshi cholli|
-
+|7| power regulator, ultrasonic sensor, breadboard, water dispensor(sprinkler)|bolts, server motor,pipe and screws| water dispensing mechanism| dispensing of water to the microgreen| https://yout.ube/EOnhLrAKLFo| ABHISHEK GANIGER| 
