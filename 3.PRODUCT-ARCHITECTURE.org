@@ -37,15 +37,8 @@
 ** 3.3 Selected Concept
 
 
-
-
-
-
-
-
-![WhatsApp Image 2022-12-24 at 16 13 24](https://user-images.githubusercontent.com/119643070/209439563-700dc839-7647-43df-ba8d-ea0d461348e2.jpg)
-
 ** 3.4Product Architecture
+![WhatsApp Image 2022-12-24 at 19 47 43](https://user-images.githubusercontent.com/119643070/209439736-11a76bef-253d-4703-8786-1d4817992636.jpg)
 
 |Dispensing unit| moving unit|indication unit|
 |material interaction|yes|no|
