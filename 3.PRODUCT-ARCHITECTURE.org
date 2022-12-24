@@ -35,6 +35,8 @@
 |-|USE OF STANDARD PARTS| it uses all standard parts|+7|
 |-|COST| can be little over budget|-18|
 
+
+
 |Dispensing unit| moving unit|indication unit|
 |material interaction|yes|no|
 |data interaction|no|yes|
