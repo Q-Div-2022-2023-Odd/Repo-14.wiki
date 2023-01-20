@@ -12,6 +12,7 @@
 ## 4.2 Turn table
 ![image](https://user-images.githubusercontent.com/119830984/213608429-d3a434bf-a517-4645-b08f-392f4cac31b4.png)
 ![Assem1 srushti](https://user-images.githubusercontent.com/119643070/213647137-17c6f9b1-02f9-4006-8457-8eebd94e99e6.jpg)
+![base srushti](https://user-images.githubusercontent.com/119643070/213647699-e331b0a2-6f22-4557-949d-98e1fd6e6bb7.jpg)
 
 
 
