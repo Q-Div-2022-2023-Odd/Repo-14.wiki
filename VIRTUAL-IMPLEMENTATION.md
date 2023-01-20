@@ -19,7 +19,7 @@
 ## 4.3 Bill of materials
 |Sl No.|Part Name|Materials with which the part is made up of|Description about parts|Quantity required|Fabrication process if needed|
 |------|---------|---------------------|----------|-----------|---------|
-|1|Plastic container|(18*18*18)cm|01|Cutting and bending|
+|1|Water Dispensor|Plastic container|(18*18*18)cm|01|Cutting and bending|
 |2|TurnTable|Wooden ||1|Cutting and bending|
 |3|Microcontroller|Arduino Mega|AT2560|01|-|
 |4|DC geared Motor|-||01||
