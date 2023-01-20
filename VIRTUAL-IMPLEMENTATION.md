@@ -16,7 +16,13 @@
 ![part2 srushti](https://user-images.githubusercontent.com/119643070/213651234-c3d8cbf4-001c-40a2-96c5-2bb0304ebdf3.jpg)
 ![image](https://user-images.githubusercontent.com/119643070/213651753-42ad2997-8eda-46a3-98db-10919e5376dd.png)
 
-
+## 4.3 Bill of materials
+|Sl No.|Part Name|Materials with which the part is made up of|Description about parts|Quantity required|Fabrication process if needed|
+|------|---------|---------------------|----------|-----------|---------|
+|1|Plastic container|(18*18*18)cm|01|Cutting and bending|
+|2|TurnTable|Wooden ||1|Cutting and bending|
+|3|Microcontroller|Arduino Mega|AT2560|01|-|
+|4|DC geared Motor|-||01||
 
 
 
