@@ -9,8 +9,10 @@
 ![ss of circuit diagram](https://user-images.githubusercontent.com/119643070/213527354-d831cca2-375a-4fb4-8c81-4fa37cfda1dd.png)
 
 
-## 4.2 
+## 4.2 Turn table
 ![image](https://user-images.githubusercontent.com/119830984/213608429-d3a434bf-a517-4645-b08f-392f4cac31b4.png)
+![Assem1 srushti](https://user-images.githubusercontent.com/119643070/213647137-17c6f9b1-02f9-4006-8457-8eebd94e99e6.jpg)
+
 
 
 
