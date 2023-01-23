@@ -1,12 +1,8 @@
 # 4. VIRTUAL IMPLEMENTATION
 ## 4.1  Water dispensor 
-![WhatsApp Image 2023-01-19 at 23 34 59](https://user-images.githubusercontent.com/119643070/213526646-ddd6903d-ee9d-4aa9-95c8-982423892e27.jpg)
+![Screenshot (14)](https://user-images.githubusercontent.com/119643070/213966530-e36c6131-fd14-41e1-8180-0c4f20d5b65d.png)
+![Screenshot (15)](https://user-images.githubusercontent.com/119643070/213966572-0e8d7e98-a9bf-4a6a-ad70-3bda3be2d0de.png)
 
-![WhatsApp Image 2023-01-19 at 23 34 42](https://user-images.githubusercontent.com/119643070/213526470-02708eeb-119e-4c8b-9d7f-51bab57da7b1.jpg)
-![WhatsApp Image 2023-01-19 at 23 35 28](https://user-images.githubusercontent.com/119643070/213526800-a90a137f-dc46-46bc-ae47-f3925232d971.jpg)
-![WhatsApp Image 2023-01-19 at 23 36 51](https://user-images.githubusercontent.com/119643070/213526859-77f241c4-86a7-46ce-8b01-4ad7a6981085.jpg)
-![WhatsApp Image 2023-01-19 at 22 33 29](https://user-images.githubusercontent.com/119643070/213527060-e23bdae9-4b84-49a0-958a-1c643a8ef131.jpg)
-![ss of circuit diagram](https://user-images.githubusercontent.com/119643070/213527354-d831cca2-375a-4fb4-8c81-4fa37cfda1dd.png)
 
 
 ## 4.2 Turn table
