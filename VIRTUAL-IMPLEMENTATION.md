@@ -31,6 +31,11 @@ https://www.circuito.io/app?components=512,11021,752394,956215
 ## 4.6 Flowchart
 ![image](https://user-images.githubusercontent.com/119830984/214073994-241770b4-43c8-47d3-8af7-8dd91083c623.png)
 
+## 4.7 Bill of materials
+|Sl no.|Part name|Materials with which the part is made up of| Description about parts |Quantity required| Fabrication processes if needed|
+|------|---------|-------------------------------------------|-------------------------|-----------------|--------------------------------|
+|1|Buzzer|flexible ferromagnetic disk|12mm,5V|01|-|
+|2| 
 
 
 
