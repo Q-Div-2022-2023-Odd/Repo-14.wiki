@@ -13,10 +13,12 @@
 |Sl No.|Part Name|Materials with which the part is made up of|Description about parts|Quantity required|Fabrication process if needed|
 |------|---------|---------------------|----------|-----------|---------|
 |1|Water Dispensor|Plastic container|(16*16*16)cm|01|Cutting and bending|
-|2|TurnTable|Wooden ||1|Cutting and bending|
+|2|TurnTable|Wooden ||01|Cutting and bending|
 |3|Microcontroller|Arduino Mega|AT2560|01|-|
 |4|Water Pump|Made from plastic or Metal|12v Dc Water Pump|01|-|
 |5|Relay Module|Electromagnet|5v Relay Module|02|-|
+|6|Ultrasonic sensor|Piezoelectric crystals & Nickel ferric aluminimum alloy||01|-|
+
 
 
 
