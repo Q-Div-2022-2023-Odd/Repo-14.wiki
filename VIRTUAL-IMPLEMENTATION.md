@@ -35,7 +35,10 @@ https://www.circuito.io/app?components=512,11021,752394,956215
 |Sl no.|Part name|Materials with which the part is made up of| Description about parts |Quantity required| Fabrication processes if needed|
 |------|---------|-------------------------------------------|-------------------------|-----------------|--------------------------------|
 |1|Buzzer|flexible ferromagnetic disk|12mm,5V|01|-|
-|2| 
+|2| Water level sensor module|-|Pressure transducers|01|-|
+|3|Jumper wires| annealed copper wire|01|-|
+|4| Arduino Uno|-|-|01|-|
+|5|NPN Transistor| semiconductor materials| Most transistors are made up of pure silicon|01|-
 
 
 
