@@ -9,8 +9,12 @@
 
 
 ## 4.2 Turn table
+![srushti 2](https://user-images.githubusercontent.com/119643070/214031415-2d523d2f-627a-4a6d-9acc-de5021733715.png)
 
-## 4.3 Bill of materials
+## 4.3 Buzzer
+![srushti 1](https://user-images.githubusercontent.com/119643070/214031267-23badea0-5c16-4b84-90b5-b36e922f8b13.png)
+
+## 4.4 Bill of materials
 |Sl No.|Part Name|Materials with which the part is made up of|Description about parts|Quantity required|Fabrication process if needed|
 |------|---------|---------------------|----------|-----------|---------|
 |1|Water Dispensor|Plastic container|(16*16*16)cm|01|Cutting and bending|
