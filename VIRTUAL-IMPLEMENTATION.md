@@ -24,7 +24,9 @@
 |5|Relay Module|Electromagnet|5v Relay Module|02|-|
 |6|Ultrasonic sensor|Piezoelectric crystals & Nickel ferric aluminimum alloy||01|-|
 
+## Circuit diagram
 
+https://www.circuito.io/app?components=512,11021,752394,956215
 
 
 
