@@ -10,6 +10,7 @@
 
 ## 4.2 Turn table
 ![srushti 2](https://user-images.githubusercontent.com/119643070/214031415-2d523d2f-627a-4a6d-9acc-de5021733715.png)
+![ss sru](https://user-images.githubusercontent.com/119643070/214359139-d6399b8b-bf3e-4471-b275-2a5ffb8dc371.png)
 
 ## 4.3 Buzzer
 ![srushti 1](https://user-images.githubusercontent.com/119643070/214031267-23badea0-5c16-4b84-90b5-b36e922f8b13.png)
