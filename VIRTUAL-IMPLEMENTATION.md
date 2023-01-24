@@ -29,6 +29,7 @@
 |8|Nuts and Bolts|-|-|06|-|
 |9|Pipe|Hose Food Grade Pipe|1.5cm diameter|01|-|
 ##  Circuit diagram
+![Screenshot (16)](https://user-images.githubusercontent.com/119643070/214369671-d62b449a-b1d5-4b5f-bfdb-fe1079af8b94.png)
 
 
 
