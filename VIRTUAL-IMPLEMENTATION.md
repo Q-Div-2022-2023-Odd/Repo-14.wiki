@@ -42,5 +42,7 @@
 |4| Arduino Uno|-|-|01|-|
 |5|NPN Transistor| semiconductor materials| Most transistors are made up of pure silicon|01|-
 
+## 4.8 Led
+![led ](https://user-images.githubusercontent.com/119643070/214361086-94565ede-4056-427b-b03c-0b5b6df6d9de.png)
 
 
