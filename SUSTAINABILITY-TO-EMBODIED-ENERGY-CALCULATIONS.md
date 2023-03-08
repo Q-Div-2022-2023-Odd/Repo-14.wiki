@@ -1,6 +1,6 @@
 # SUSTAINABILITY TO EMBODIED ENERGY CALCULATIONS
 |Consumables|Specification |as| per| BOM||Qty|Total|Unit| Embodied Energy|Total Embodied Energy|
-|----|----|----|----|---|---|----|----|----|----|----|---|
+|----|----|----|----|---|---|----|----|----|----|----|
 ||Length(m)|width(m)|Thickness(m)|Volume(m^3)|Weight(Kg)||Volume(m^3)|Weight(kg)|MJ/m^3|MJ/kg|MJ|
 |Foam sheet|0.5|0.5|0.01|0.0025|0.155|1|0.0025|0.155|85|13.175|
 |Foam sheet|0.6|0.6|0.05|0.018 |1.116|1|0.018 |1.116|85|94.86|
