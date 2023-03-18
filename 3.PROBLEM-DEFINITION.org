@@ -59,7 +59,7 @@
 ** * PROBLEM DEFINTION VERSION 1.2:
 *** Design a semi automatic microgreen system that is able to provide good and hygienic yield. It should grow plants with more nutritional content. The microgreen should be easily portable and user-friendly. The cost of the system should not exceed INR 4000. It should function continuosly for 24 hours.
 
-* 3.5Identifying functions:
+* 3.5 Identifying functions:
 |SL NO.| FUNCTIONS|
 |------|----------|
 |1| The system should provide nutritious yield.|
