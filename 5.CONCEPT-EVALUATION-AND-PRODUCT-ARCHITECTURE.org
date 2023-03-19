@@ -1,4 +1,4 @@
-** # PUGH CHART
+**  PUGH CHART
 
 |------------|
 |DESIGN OBJECTIVES|WEIGHTS|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4|
@@ -50,6 +50,15 @@
 ** 5.3 Product Architecture
 
 
+
+
+
+
+
+
+* 5.4 Functional Clustering[[C:\Users\hp\Downloads\WhatsApp Image 2022-12-24 at 7.46.04 PM.jpeg]]
+
+* 5.5 Interaction between subsystem
 |Dispensing unit| moving unit|indication unit|
 |material interaction|yes|no|
 |data interaction|no|yes|
@@ -67,9 +76,3 @@
 |Data |	yes|no|
 |spatial|-|-|
 
-
-
-
-
-
-* 5.4 Functional Clustering[[C:\Users\hp\Downloads\WhatsApp Image 2022-12-24 at 7.46.04 PM.jpeg]]
